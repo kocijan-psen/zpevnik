@@ -43,6 +43,7 @@ ARTIST_FIXES = {
     "motorhead": "Motörhead",
     "nohavica jarek": "Jarek Nohavica",
     "nohavica jaromír": "Jarek Nohavica",
+    "jaromír nohavica": "Jarek Nohavica",
     "novák petr": "Petr Novák",
     "plíhal karel": "Karel Plíhal",
     "redl vlasta": "Vlasta Redl",
