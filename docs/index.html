@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zpěvník</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- POHLED 1: Seznam písní -->
+  <div id="list-view" class="container">
+    <header class="top-bar">
+      <h1>Zpěvník</h1>
+
+      <input
+        type="search"
+        id="search-input"
+        placeholder="Hledej píseň nebo interpreta..."
+        autocomplete="off"
+      >
+
+      <div class="sort-controls">
+        <button id="sort-artist" class="sort-btn active">Podle interpreta</button>
+        <button id="sort-title" class="sort-btn">Podle názvu</button>
+      </div>
+
+      <div id="song-count" class="song-count">Načítám písně...</div>
+    </header>
+
+    <ul id="song-list" class="song-list"></ul>
+  </div>
+
+  <!-- POHLED 2: Text vybrané písně -->
+  <div id="song-view" class="container hidden">
+    <header class="song-header">
+      <button id="back-btn" class="back-btn">← Zpět na seznam</button>
+      <h2 id="song-title"></h2>
+      <p id="song-artist" class="detail-artist"></p>
+    </header>
+
+    <main id="song-lyrics" class="song-lyrics"></main>
+  </div>
+
+  <script src="zpevnikHT.js"></script>
+</body>
+</html>

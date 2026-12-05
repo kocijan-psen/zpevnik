@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f4f4f6;
+  color: #1c1c1e;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Horní lišta s vyhledáváním */
+.top-bar,
+.song-header {
+  position: sticky;
+  top: 0;
+  background-color: #ffffff;
+  padding: 16px;
+  border-bottom: 1px solid #e5e5ea;
+}
+
+h1 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+}
+
+#search-input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 1rem;
+  border: 1px solid #c7c7cc;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.sort-controls {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.sort-btn {
+  flex: 1;
+  padding: 9px 12px;
+  font-size: 0.9rem;
+  border: 1px solid #c7c7cc;
+  border-radius: 8px;
+  background-color: #f4f4f6;
+  color: #1c1c1e;
+  cursor: pointer;
+}
+
+.sort-btn.active {
+  background-color: #1c1c1e;
+  color: #ffffff;
+  border-color: #1c1c1e;
+  font-weight: 600;
+}
+
+.song-count {
+  font-size: 0.85rem;
+  color: #636366;
+}
+
+/* Seznam písní */
+.song-list {
+  list-style: none;
+}
+
+.song-item {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f0f0f3;
+  cursor: pointer;
+}
+
+.song-item:hover,
+.song-item:active {
+  background-color: #f4f4f6;
+}
+
+.song-primary {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.song-secondary {
+  font-size: 0.9rem;
+  color: #636366;
+}
+
+.empty-state {
+  padding: 32px 16px;
+  text-align: center;
+  color: #636366;
+}
+
+/* Detail písně */
+.back-btn {
+  background: none;
+  border: none;
+  color: #007aff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 10px;
+  padding: 4px 0;
+}
+
+.detail-artist {
+  color: #636366;
+  font-size: 0.95rem;
+}
+
+.song-lyrics {
+  padding: 20px 16px 48px;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  white-space: pre-wrap;
+}
