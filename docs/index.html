@@ -11,12 +11,15 @@
   <!-- POHLED 1: Seznam písní -->
   <div id="list-view" class="container">
     <header class="top-bar">
-      <h1>Zpěvník</h1>
+      <div class="header-row">
+        <h1>Zpěvník</h1>
+        <button id="theme-toggle-list" class="tool-btn" aria-label="Přepnout tmavý režim">🌙</button>
+      </div>
 
       <input
         type="search"
         id="search-input"
-        placeholder="Hledej píseň nebo interpreta..."
+        placeholder="Hledej interpreta, název nebo úryvek textu..."
         autocomplete="off"
       >
 
@@ -34,7 +37,16 @@
   <!-- POHLED 2: Text vybrané písně -->
   <div id="song-view" class="container hidden">
     <header class="song-header">
-      <button id="back-btn" class="back-btn">← Zpět na seznam</button>
+      <div class="song-toolbar">
+        <button id="back-btn" class="back-btn">← Zpět</button>
+
+        <div class="reading-controls">
+          <button id="font-decrease" class="tool-btn" aria-label="Zmenšit písmo">A-</button>
+          <button id="font-increase" class="tool-btn" aria-label="Zvětšit písmo">A+</button>
+          <button id="theme-toggle-song" class="tool-btn" aria-label="Přepnout tmavý režim">🌙</button>
+        </div>
+      </div>
+
       <h2 id="song-title"></h2>
       <p id="song-artist" class="detail-artist"></p>
     </header>
